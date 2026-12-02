@@ -106,7 +106,7 @@ def welcome_text() -> str:
         + mb("CONTACT OUR SUPPORT TEAM:")+ ("@Quizon_Official_BOT") + "\n\n"
 
         + mb("Public Channel") + " ⤵️\n"
-        + "https://t.me/+7JnMp1rKAm8yNTll") +"\n\n"
+        + ("https://t.me/+7JnMp1rKAm8yNTll") +"\n\n"
 
         + "💬 " + mb("THANK YOU FOR CHOOSING QUIZON!")
     )
